@@ -1,6 +1,16 @@
 [
   {
     "year": "2026",
+    "month": "12",
+    "category": "Invited Talk",
+    "text": "<u>Min-Seong</u> presented an invited talk entitled \"High-Speed Interface: Clock Generation Basics\" at Sungkyunkwan University (hosted by IDEC Academy).",
+    "links": [],
+    "figures": [
+      "ms-choo-profile-img.png"
+    ]
+  },
+  {
+    "year": "2026",
     "month": "11",
     "category": "Patent",
     "text": "A patent entitled \"디지털 등화기 및 이의 동작 방법\" was allowed (decision to grant) by the Korean Intellectual Property Office.",
