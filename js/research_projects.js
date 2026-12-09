@@ -24,6 +24,7 @@ $(document).ready(function () {
           "PAM-4 고속 직렬 인터페이스 수신기 등화기 성능 분석",
         sponsor: "Korea Electronics Technology Institute (KETI)",
         type: "industry",   // 산학(연구개발서비스)
+        status: "Completed",
         desc:
           "PAM-4 DSP 기반 수신기의 DFE/FFE 등화기 알고리즘 구현 및 성능 분석 코드 개발 (ZCU208 RFSoC 기반 PAM-4 수신기 DSP 플랫폼, AWGN 채널 BER/SER 분석). 상위 과제: 차세대 서버 및 가속기 시스템을 위한 FRA 및 텔레메트리 지원 PCIe Retimer IC 개발 (한국전자기술연구원 외부 전문기술 활용).",
       },
