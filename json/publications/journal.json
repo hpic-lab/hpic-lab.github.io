@@ -33,9 +33,8 @@
     "status": "IEEE TCAS-II",
     "title": "XOR-Spikformer: A Resource-Efficient FPGA Accelerator for Spiking Transformers With XOR Residuals and Overlap Regularization",
     "image": "",
-    "progress": "Early Access",
     "journal": "IEEE TCAS-II",
-    "reference": "<i>IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)</i>, 2026. (*Equally Credited Authors)",
+    "reference": "<i>IEEE Transactions on Circuits and Systems II: Express Briefs (TCAS-II)</i>, vol. 73, no. 12, pp. 1282-1286, Dec. 2026. (*Equally Credited Authors)",
     "authors": [
       "Han-Gil Yoo*",
       "Suk-Min Yoon*",
