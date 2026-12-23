@@ -1,5 +1,12 @@
 [
   {
+    "id": 11,
+    "img_src": "img/photo/261204_ISICAS2026_Torino.jpg",
+    "date": "20261204",
+    "name": "HPIC Lab at ISICAS 2026",
+    "content": "Torino, Italy"
+  },
+  {
     "id": 10,
     "img_src": "img/photo/261105_HPIC_Lab_Picnic.jpg",
     "date": "202611",
